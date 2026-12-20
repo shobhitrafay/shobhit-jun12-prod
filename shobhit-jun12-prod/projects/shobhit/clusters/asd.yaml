@@ -6,6 +6,7 @@ metadata:
 spec:
   blueprint:
     name: minimal
+    version: latest
   config:
     installerTtl: 365
     kubernetesVersion: v1.36.4
